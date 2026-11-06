@@ -1,0 +1,44 @@
+{
+  "week": "2026-W45",
+  "date_range": {
+    "from": "2026-11-02",
+    "to": "2026-11-08"
+  },
+  "days": [
+    {
+      "date": "2026-11-06",
+      "weight_kg": 96.6,
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "30:15",
+          "calories_kcal": 328,
+          "displayed_calories_per_hour": 697,
+          "stroke_rate_spm": 29,
+          "source": "фото монітора тренажера",
+          "source_quality": "reported_from_image"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "breakfast",
+          "source_quality": "reported",
+          "items": [
+            {"name": "сирник", "grams": 300},
+            {"name": "груша", "grams": 100},
+            {"name": "слива", "grams": 200},
+            {"name": "малина", "grams": 100}
+          ],
+          "estimate": {
+            "kcal": 850,
+            "protein_g": 35,
+            "assumptions": "сирник/сирники без уточненої рецептури; фрукти свіжі"
+          }
+        }
+      ],
+      "notes": [
+        "Харчування та тренування внесено з повідомлення і фото від 6 листопада; поживність сніданку — estimate."
+      ]
+    }
+  ]
+}
