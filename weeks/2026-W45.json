@@ -6,6 +6,18 @@
   },
   "days": [
     {
+      "date": "2026-11-03",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "30:08",
+          "distance_m": 6017,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
       "date": "2026-11-06",
       "weight_kg": 96.6,
       "workouts": [
@@ -24,10 +36,22 @@
           "meal": "breakfast",
           "source_quality": "reported",
           "items": [
-            {"name": "сирник", "grams": 300},
-            {"name": "груша", "grams": 100},
-            {"name": "слива", "grams": 200},
-            {"name": "малина", "grams": 100}
+            {
+              "name": "сирник",
+              "grams": 300
+            },
+            {
+              "name": "груша",
+              "grams": 100
+            },
+            {
+              "name": "слива",
+              "grams": 200
+            },
+            {
+              "name": "малина",
+              "grams": 100
+            }
           ],
           "estimate": {
             "kcal": 850,

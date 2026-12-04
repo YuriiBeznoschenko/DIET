@@ -6,6 +6,18 @@
   },
   "days": [
     {
+      "date": "2026-10-26",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:42",
+          "distance_m": 6017,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
       "date": "2026-10-27",
       "weight_kg": 97.5,
       "workouts": [
@@ -17,6 +29,30 @@
           "stroke_rate_spm": 28,
           "source": "фото монітора тренажера",
           "source_quality": "reported_from_image"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-10-28",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:57",
+          "distance_m": 6018,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-11-01",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:26",
+          "distance_m": 6014,
+          "source": "Strava"
         }
       ],
       "meals": []

@@ -6,9 +6,28 @@
   },
   "days": [
     {
+      "date": "2026-10-05",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:40",
+          "distance_m": 6014,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
       "date": "2026-10-06",
       "weight_kg": 96.9,
-      "workouts": [],
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:52",
+          "distance_m": 6018,
+          "source": "Strava"
+        }
+      ],
       "meals": [
         {
           "meal": "breakfast",

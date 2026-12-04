@@ -8,11 +8,30 @@
     {
       "date": "2026-10-12",
       "weight_kg": 97.6,
-      "workouts": [],
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:24",
+          "distance_m": 6014,
+          "source": "Strava"
+        }
+      ],
       "meals": [],
       "notes": [
         "Вага з повідомлення користувача 12 жовтня; харчування і тренування не перенесені, бо не повністю звірені."
       ]
+    },
+    {
+      "date": "2026-10-13",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:32",
+          "distance_m": 6018,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
     },
     {
       "date": "2026-10-14",
@@ -82,8 +101,27 @@
       ]
     },
     {
+      "date": "2026-10-15",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:07",
+          "distance_m": 6018,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
       "date": "2026-10-16",
-      "workouts": [],
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "28:42",
+          "distance_m": 6012,
+          "source": "Strava"
+        }
+      ],
       "meals": [
         {
           "meal": "breakfast",

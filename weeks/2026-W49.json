@@ -1,0 +1,57 @@
+{
+  "week": "2026-W49",
+  "date_range": {
+    "from": "2026-11-30",
+    "to": "2026-12-06"
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:10",
+          "distance_m": 6015,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-12-02",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:36",
+          "distance_m": 6012,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-12-03",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:14",
+          "distance_m": 6016,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-12-04",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:13",
+          "distance_m": 6015,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    }
+  ]
+}

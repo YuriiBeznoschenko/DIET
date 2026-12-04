@@ -100,6 +100,42 @@
       "notes": [
         "Оцінки поживності приблизні, залежать від типу сиру, горіхів і пудингу."
       ]
+    },
+    {
+      "date": "2026-10-21",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "28:58",
+          "distance_m": 6014,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-10-22",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "28:52",
+          "distance_m": 6022,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-10-23",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:11",
+          "distance_m": 6010,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
     }
   ]
 }
