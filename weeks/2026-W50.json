@@ -1,0 +1,33 @@
+{
+  "week": "2026-W50",
+  "date_range": {
+    "from": "2026-12-07",
+    "to": "2026-12-13"
+  },
+  "days": [
+    {
+      "date": "2026-12-07",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "28:43",
+          "distance_m": 6044,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    },
+    {
+      "date": "2026-12-08",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:33",
+          "distance_m": 6016,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
+    }
+  ]
+}
