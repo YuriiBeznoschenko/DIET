@@ -40,6 +40,18 @@
         }
       ],
       "meals": []
+    },
+    {
+      "date": "2026-12-10",
+      "workouts": [
+        {
+          "type": "rowing",
+          "duration": "29:15",
+          "distance_m": 6012,
+          "source": "Strava"
+        }
+      ],
+      "meals": []
     }
   ]
 }
